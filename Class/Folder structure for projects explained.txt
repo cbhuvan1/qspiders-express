@@ -1,0 +1,31 @@
+//! MVC
+
+//?MODEL-->M:--
+/*
+Model in MVC is used to represent the Schema design and validations are created in this MOdels only...
+We can Mongoose module which is used to handle the users interactions with Databases.
+Basically it gives the structure to store the Data in Databases.
+
+It Can be either ODM(object Document Mapper) or ORM(Objectrelational MOdelling)
+
+*/
+
+//? VIEWS-->V :--
+/*
+This is responsible for the presentation layer for the rendering the data for user interface.It is used as TEMPLATE ENGINE To generate Dynamic HTML files
+
+*/
+
+//?CONTROLLERS-->C:-
+/*
+IT WILL HANDLE BOTH REQUESTS AND RESPONSES ,HANDLES USER INPUT.IT IS INTERMEDIATE BETWEEN VIEWS AND MODELS
+*/
+
+//! BENEFITS OF MVC:--
+/*
+1.SEPERATE FILES CAN BE EASILY MANAGED.
+2.IT INCREASE MODULARITY AND REUSABILITY
+3.IMPROVISED TESTABILITY
+4.IT IS USED MAINLY FOR INCREASING SCALABILITY.
+
+*/
